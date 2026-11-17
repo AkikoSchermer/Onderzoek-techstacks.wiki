@@ -1,19 +1,22 @@
-## Wat zijn de bevindingen
- ### Wat heb ik onderzocht?
+### Wat zijn de bevindingen
 
-### Wat heb ik geleerd tijdens het bouwen?
+1. ### Wat heb ik onderzocht?
 
-### Wat ging makkelijk of juist lastig?
+1. ### Wat heb ik geleerd tijdens het bouwen?
 
+1. ### Wat ging makkelijk of juist lastig?
 
-## Wat zijn de overeenkomsten
-
-### Wat werkt ongeveer hetzelfde in beide techstacks?
-
-### Welke kennis uit SvelteKit kon ik hergebruiken?
+***
 
 
-## Wat zijn de verschillen?
+### Wat zijn de overeenkomsten
+
+1. ### Wat werkt ongeveer hetzelfde in beide techstacks?
+
+1. ### Welke kennis uit SvelteKit kon ik hergebruiken?
+
+
+### Wat zijn de verschillen?
 
 ### Wat werkt anders in Eleventy?
 
