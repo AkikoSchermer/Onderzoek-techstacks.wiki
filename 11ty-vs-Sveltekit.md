@@ -16,8 +16,14 @@ Wat werkt ongeveer hetzelfde in beide techstacks?
 Welke kennis uit SvelteKit kon ik hergebruiken?
 
 
+***
+
+
 ### Wat zijn de verschillen?
 
 Wat werkt anders in Eleventy?
 
 Wat zijn de voor- en nadelen van die verschillen?
+
+
+***
