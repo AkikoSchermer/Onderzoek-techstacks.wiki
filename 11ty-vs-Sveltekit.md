@@ -1,29 +1,48 @@
-### Wat zijn de bevindingen
+# Eleventy vs SvelteKit
 
-Wat heb ik onderzocht?
+## 1. Installatie en setup
 
-Wat heb ik geleerd tijdens het bouwen?
+In dit onderdeel vergelijk ik hoe je Eleventy en SvelteKit installeert en opzet.
 
-Wat ging makkelijk of juist lastig?
+### Wat zijn mijn bevindingen?
 
-***
+**Wat heb ik onderzocht?**
 
+- Hoe installeer en configureer je Eleventy?
+- Hoe start je een Eleventy-project op?
+- Welke bestanden heb je nodig om te beginnen?
 
-### Wat zijn de overeenkomsten
+**Wat heb ik geleerd tijdens het bouwen?**
 
-Wat werkt ongeveer hetzelfde in beide techstacks?
+*Nog invullen.*
 
-Welke kennis uit SvelteKit kon ik hergebruiken?
+**Wat ging makkelijk of juist lastig?**
 
+*Nog invullen.*
 
-***
+---
 
+### Wat zijn de overeenkomsten?
+
+- Wat werkt ongeveer hetzelfde in beide techstacks?
+- Welke kennis uit SvelteKit kon ik hergebruiken?
+
+*Nog invullen.*
+
+---
 
 ### Wat zijn de verschillen?
 
-Wat werkt anders in Eleventy?
+- Wat werkt anders in Eleventy dan in SvelteKit?
+- Wat zijn de voordelen van deze verschillen?
+- Wat zijn de nadelen van deze verschillen?
 
-Wat zijn de voor- en nadelen van die verschillen?
+*Nog invullen.*
 
+---
 
-***
+### Bronnen
+
+- [[Eleventy documentatie](https://www.11ty.dev/docs/)](https://www.11ty.dev/docs/)
+- [[Learn Eleventy](https://learneleventy.dev/)](https://learneleventy.dev/)
+- [[SvelteKit documentatie](https://svelte.dev/docs/kit/introduction)](https://svelte.dev/docs/kit/introduction)
