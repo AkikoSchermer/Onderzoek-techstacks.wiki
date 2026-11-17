@@ -66,8 +66,7 @@ Bij Eleventy duurde de setup voor mij wat langer, omdat ik eerst moest uitzoeken
 
 ### Developer Experience (DX)
 
-Voor de installatie vond ik de Developer Experience van SvelteKit fijner. Ik hoefde minder zelf in te stellen en kon sneller aan de slag.
-
+Voor de installatie vond ik de Developer Experience van SvelteKit fijner. Ik kon sneller beginnen, omdat de basisconfiguratie al voor me was aangemaakt.
 ---
 
 ### Bronnen
