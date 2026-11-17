@@ -64,6 +64,8 @@ Het voordeel van SvelteKit vond ik dat ik sneller kon beginnen met bouwen.
 
 Bij Eleventy duurde de setup voor mij wat langer, omdat ik eerst moest uitzoeken wat ik allemaal nodig had.
 
+---
+
 ### Developer Experience (DX)
 
 Voor de installatie vond ik de Developer Experience van SvelteKit fijner. Ik kon sneller beginnen, omdat de basisconfiguratie al voor me was aangemaakt.
