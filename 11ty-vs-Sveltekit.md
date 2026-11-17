@@ -43,6 +43,6 @@ In dit onderdeel vergelijk ik hoe je Eleventy en SvelteKit installeert en opzet.
 
 ### Bronnen
 
-- [[Eleventy documentatie](https://www.11ty.dev/docs/)](https://www.11ty.dev/docs/)
-- [[Learn Eleventy](https://learneleventy.dev/)](https://learneleventy.dev/)
-- [[SvelteKit documentatie](https://svelte.dev/docs/kit/introduction)](https://svelte.dev/docs/kit/introduction)
+- [Eleventy documentatie](https://www.11ty.dev/docs/)
+- [Learn Eleventy](https://learneleventy.dev/)
+- [SvelteKit documentatie](https://svelte.dev/docs/kit/introduction)
