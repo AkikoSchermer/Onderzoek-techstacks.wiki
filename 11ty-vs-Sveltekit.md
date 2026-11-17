@@ -56,13 +56,7 @@ Ook kan ik bij allebei een lokale development server starten om mijn website tij
 
 ### Wat zijn de verschillen?
 
-Bij SvelteKit kon ik met één commando een project aanmaken waarbij de basisconfiguratie al aanwezig was.
-
-Bij Eleventy moest ik tijdens de lessen meer handmatig instellen, zoals de mappenstructuur en de scripts in `package.json`.
-
-Het voordeel van SvelteKit vond ik dat ik sneller kon beginnen met bouwen.
-
-Bij Eleventy duurde de setup voor mij wat langer, omdat ik eerst moest uitzoeken wat ik allemaal nodig had.
+Bij SvelteKit werd de basisconfiguratie automatisch aangemaakt. Bij Eleventy moest ik tijdens de lessen zelf de mappenstructuur en scripts in package.json instellen.
 
 ---
 
