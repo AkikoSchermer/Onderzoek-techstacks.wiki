@@ -72,6 +72,6 @@ Voor de installatie vond ik de Developer Experience van SvelteKit fijner. Ik hoe
 
 ### Bronnen
 
-- [Learning documentation](https://www.11ty.dev/docs/)(https://www.11ty.dev/docs/)
+- [Learning documentation](https://www.11ty.dev/docs/)
 - [Learn Eleventy](https://learneleventy.dev/)
 - [SvelteKit documentatie](https://svelte.dev/docs/kit/introduction)
