@@ -38,12 +38,6 @@ Hiermee geef ik aan dat Eleventy mijn bestanden uit de `src`-map moet halen en d
 
 Ik heb ook geleerd dat Eleventy een Static Site Generator is. Eleventy verwerkt mijn templates en maakt daar gewone HTML-bestanden van.
 
-**Wat ging makkelijk of juist lastig?**
-
-SvelteKit vond ik makkelijker om op te zetten, omdat er al veel voor me werd klaargezet.
-
-Bij Eleventy moest ik meer zelf doen. 
-
 ---
 
 ### Wat zijn de overeenkomsten?
@@ -63,6 +57,7 @@ Bij SvelteKit werd de basisconfiguratie automatisch aangemaakt. Bij Eleventy moe
 ### Developer Experience (DX)
 
 Voor de installatie vond ik de Developer Experience van SvelteKit fijner. Ik kon sneller beginnen, omdat de basisconfiguratie al voor me was aangemaakt.
+
 ---
 
 ### Bronnen
